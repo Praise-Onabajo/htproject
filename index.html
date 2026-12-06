@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HIS TOUCH | Luxury Men's Clothing & Accessories</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: { extend: {
+    colors: { brand: {
+      black:'#0a0a0a', dark:'#121212', card:'#1a1a1a', border:'#2a2a2a',
+      silver:'#d4d4d4', 'silver-light':'#f5f5f5', 'silver-dark':'#8a8a8a',
+      accent:'#c5a059', platinum:'#e5e5e5' } },
+    fontFamily: { serif:['Playfair Display','Georgia','serif'], sans:['Inter','sans-serif'] }
+  } }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+body { background:#0a0a0a; color:#d4d4d4; font-family:'Inter',sans-serif; overflow-x:hidden; }
+h1,h2,h3,h4,.font-serif { font-family:'Playfair Display',Georgia,serif; }
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:#0a0a0a; }
+::-webkit-scrollbar-thumb { background:#2a2a2a; border-radius:3px; }
+::-webkit-scrollbar-thumb:hover { background:#4a4a4a; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+.animate-fade-in { animation:fadeIn .8s cubic-bezier(.16,1,.3,1) forwards; }
+.slide-bg { position:absolute; inset:0; background-size:cover; background-position:center; opacity:0;
+  transition:opacity 1.5s ease-in-out, transform 6s ease-in-out; transform:scale(1.06); }
+.slide-bg.active { opacity:.28; transform:scale(1); }
+.faq-open i { transform:rotate(180deg); }
+</style>
+</head>
+<body class="bg-brand-black text-brand-silver antialiased selection:bg-brand-silver selection:text-black">
+<div id="app" class="min-h-screen flex flex-col relative">
+
+  <!-- PROMO BANNER -->
+  <div id="promo-banner" class="bg-gradient-to-r from-neutral-900 via-zinc-800 to-neutral-900 text-brand-platinum text-[11px] sm:text-xs md:text-sm py-2 px-4 text-center tracking-widest uppercase border-b border-brand-border flex items-center justify-center gap-3 z-50">
+    <i class="fa-solid fa-gem text-brand-silver animate-pulse hidden sm:inline"></i>
+    <span class="truncate">December Sale: 10% off every cart over ₦500,000. Savings applied automatically.</span>
+    <button onclick="document.getElementById('promo-banner').style.display='none'" class="text-zinc-400 hover:text-white ml-2 flex-shrink-0"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+
+  <!-- EDITORIAL WELCOME LANDING VIEW -->
+  <section id="view-welcome" class="relative flex-1 min-h-[92vh] flex flex-col items-center justify-between py-12 sm:py-16 px-6 text-center overflow-hidden">
+    <div class="slideshow absolute inset-0 z-0 overflow-hidden pointer-events-none">
+      <div class="slide-bg active" style="background-image:url('https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&q=80&w=1920')"></div>
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=1920')"></div>
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1533867617858-e7d97e0afd8b?auto=format&fit=crop&q=80&w=1920')"></div>
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&q=80&w=1920')"></div>
+      <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1589756823615-99d749455f4d?auto=format&fit=crop&q=80&w=1920')"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-brand-black/80 via-brand-black/55 to-brand-black"></div>
+    </div>
+
+    <div class="relative z-10 animate-fade-in">
+      <span class="text-[10px] sm:text-xs uppercase tracking-[0.45em] text-brand-silver-dark">Lagos &bull; London &bull; Milan</span>
+    </div>
+
+    <div class="relative z-10 max-w-2xl mx-auto flex flex-col items-center animate-fade-in my-auto py-8">
+      <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-black/50 backdrop-blur-sm border border-brand-accent/50 flex items-center justify-center mb-6 shadow-2xl">
+        <svg viewBox="0 0 100 100" class="w-12 h-12 sm:w-14 sm:h-14 text-white" fill="currentColor">
+          <text x="50" y="58" font-family="Playfair Display, serif" font-size="44" font-weight="bold" text-anchor="middle">H</text>
+          <path d="M20 78c15 12 45 12 60 0" stroke="#c5a059" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-serif tracking-[0.2em] text-white uppercase font-bold leading-tight">
+        His Touch
+      </h1>
+
+      <div class="w-16 h-[1px] bg-brand-accent my-5"></div>
+
+      <p class="text-xs sm:text-sm uppercase tracking-[0.35em] text-brand-silver">
+        Bespoke Tailoring &bull; Horology &bull; Fine Accessories
+      </p>
+
+      <p class="font-serif italic text-sm sm:text-base text-brand-silver-dark max-w-md mt-4 leading-relaxed">
+        "Absolute luxury is in the subtlety of the touch."
+      </p>
+
+      <div class="mt-10">
+        <button type="button" onclick="enterMainApp()" class="group relative inline-flex items-center gap-4 border border-white/80 bg-black/40 backdrop-blur-sm text-white hover:bg-white hover:text-black transition-all duration-300 px-10 py-4 text-xs uppercase tracking-[0.3em] font-semibold cursor-pointer">
+          <span>Enter Atelier</span>
+          <i class="fa-solid fa-arrow-right-long transition-transform duration-300 group-hover:translate-x-1.5"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="relative z-10 animate-fade-in">
+      <p class="text-[10px] uppercase tracking-[0.3em] text-brand-silver-dark">Private Gentlemen's Showcase &bull; Est. Collection 2026</p>
+    </div>
+  </section>
+
+  <!-- MAIN APP -->
+  <div id="view-main" class="hidden flex-col min-h-screen">
+
+    <header class="sticky top-0 z-40 bg-brand-black/95 backdrop-blur border-b border-brand-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <button onclick="toggleMobileMenu()" class="md:hidden text-white text-xl p-2"><i class="fa-solid fa-bars"></i></button>
+
+        <div class="flex items-center gap-3 cursor-pointer" onclick="navigateTo('home')">
+          <div class="w-10 h-10 rounded-full bg-neutral-900 border border-brand-silver/30 flex items-center justify-center flex-shrink-0"><span class="font-serif font-bold text-lg text-white">H</span></div>
+          <div>
+            <span class="font-serif text-base sm:text-lg font-bold tracking-widest text-white uppercase block leading-none">His Touch</span>
+            <span class="text-[9px] uppercase tracking-[0.25em] text-brand-silver-dark">Luxury</span>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-xs uppercase tracking-widest font-medium">
+          <button onclick="navigateTo('home')" class="text-white hover:text-brand-silver transition">Home</button>
+          <div class="relative group py-4">
+            <button class="flex items-center gap-1 text-brand-silver hover:text-white transition">Shop <i class="fa-solid fa-chevron-down text-[10px]"></i></button>
+            <div class="absolute top-full left-0 w-64 bg-neutral-900 border border-brand-border shadow-2xl rounded-lg py-2 hidden group-hover:block z-50">
+              <button onclick="filterCategory('All')" class="w-full text-left px-4 py-2.5 text-xs uppercase hover:bg-neutral-800 text-white font-semibold">All Categories</button>
+              <div class="border-t border-brand-border my-1"></div>
+              <div id="dropdown-categories" class="max-h-80 overflow-y-auto"></div>
+            </div>
+          </div>
+          <button onclick="navigateTo('about')" class="text-brand-silver hover:text-white transition">About Us</button>
+          <button onclick="navigateTo('faqs')" class="text-brand-silver hover:text-white transition">FAQs</button>
+          <button onclick="navigateTo('locations')" class="text-brand-silver hover:text-white transition">Locations</button>
+          <button onclick="navigateTo('contact')" class="text-brand-silver hover:text-white transition">Contact</button>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-4">
+          <button onclick="openSearchModal()" class="text-brand-silver hover:text-white p-2" title="Search"><i class="fa-solid fa-magnifying-glass text-base"></i></button>
+          <button onclick="openWishlistModal()" class="text-brand-silver hover:text-white p-2 relative" title="Wishlist">
+            <i class="fa-regular fa-heart text-base"></i>
+            <span id="wishlist-badge" class="absolute top-0 right-0 bg-brand-accent text-black font-bold text-[10px] w-4 h-4 rounded-full flex items-center justify-center hidden">0</span>
+          </button>
+          <button onclick="openCartDrawer()" class="text-brand-silver hover:text-white p-2 relative" title="Shopping Bag">
+            <i class="fa-solid fa-bag-shopping text-lg"></i>
+            <span id="cart-count-badge" class="absolute -top-1 -right-1 bg-white text-black font-bold text-[10px] w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 bg-brand-black/95 transform -translate-x-full transition-transform duration-300 md:hidden flex flex-col p-6">
+      <div class="flex items-center justify-between pb-6 border-b border-brand-border">
+        <span class="font-serif text-lg font-bold tracking-widest text-white uppercase">His Touch</span>
+        <button onclick="toggleMobileMenu()" class="text-white text-xl p-2"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="flex flex-col gap-4 py-6 text-sm uppercase tracking-widest font-medium overflow-y-auto flex-1">
+        <button onclick="navigateTo('home'); toggleMobileMenu();" class="text-left py-2 text-white">Home</button>
+        <div class="py-2 text-brand-silver border-b border-brand-border pb-3">
+          <span class="block text-xs text-brand-silver-dark mb-2">Categories</span>
+          <div id="mobile-categories-list" class="grid grid-cols-2 gap-2 text-xs"></div>
+        </div>
+        <button onclick="navigateTo('about'); toggleMobileMenu();" class="text-left py-2 text-brand-silver">About Us</button>
+        <button onclick="navigateTo('faqs'); toggleMobileMenu();" class="text-left py-2 text-brand-silver">FAQs</button>
+        <button onclick="navigateTo('locations'); toggleMobileMenu();" class="text-left py-2 text-brand-silver">Locations</button>
+        <button onclick="navigateTo('contact'); toggleMobileMenu();" class="text-left py-2 text-brand-silver">Contact</button>
+        <button onclick="navigateTo('shipping'); toggleMobileMenu();" class="text-left py-2 text-brand-silver">Shipping & Returns</button>
+        <button onclick="navigateTo('policy'); toggleMobileMenu();" class="text-left py-2 text-brand-silver">Privacy Policy</button>
+      </div>
+    </div>
+
+    <!-- Floating cart -->
+    <div class="fixed bottom-6 right-6 z-30 bg-white text-black rounded-full shadow-2xl cursor-pointer hover:scale-110 transition flex items-center justify-center w-14 h-14 border-2 border-brand-silver" onclick="openCartDrawer()" title="Open Cart">
+      <i class="fa-solid fa-bag-shopping text-xl"></i>
+      <span id="floating-cart-badge" class="absolute -top-1 -right-1 bg-black text-white font-bold text-xs w-6 h-6 rounded-full flex items-center justify-center border border-white">0</span>
+    </div>
+
+    <main class="flex-1">
+
+      <!-- HOME -->
+      <div id="page-home" class="page-view animate-fade-in">
+        <section class="relative h-[70vh] min-h-[460px] flex items-center justify-center text-center px-4 overflow-hidden">
+          <div class="slideshow absolute inset-0 z-0">
+            <div class="slide-bg active" style="background-image:url('https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&q=80&w=1920')"></div>
+            <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=1920')"></div>
+            <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1589756823615-99d749455f4d?auto=format&fit=crop&q=80&w=1920')"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black/80 to-brand-black/50"></div>
+          </div>
+          <div class="relative z-10 max-w-3xl mx-auto space-y-6">
+            <span class="text-xs uppercase tracking-[0.4em] text-brand-silver bg-black/60 px-4 py-1.5 rounded-full border border-brand-border">New Collection 2026</span>
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-serif font-bold text-white tracking-wider leading-tight">Crafted for Excellence</h1>
+            <p class="text-sm sm:text-base text-brand-silver max-w-xl mx-auto font-light">Impeccable bespoke suits, artisanal leather goods, and refined horology designed for men of distinction.</p>
+            <div class="pt-4 flex flex-wrap justify-center gap-4">
+              <button onclick="scrollToCatalog()" class="bg-white text-black text-xs uppercase tracking-widest font-semibold px-8 py-4 rounded hover:bg-brand-silver transition shadow-xl">Explore Collection</button>
+              <button onclick="navigateTo('about')" class="border border-brand-silver text-white text-xs uppercase tracking-widest font-semibold px-8 py-4 rounded hover:bg-white/10 transition">Our Heritage</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-12 bg-neutral-950 border-b border-brand-border">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-8">
+              <h2 class="text-xl sm:text-2xl font-serif font-bold text-white tracking-wide">Shop by Category</h2>
+              <button onclick="filterCategory('All'); scrollToCatalog();" class="text-xs uppercase tracking-widest text-brand-silver hover:underline">View All</button>
+            </div>
+            <div id="category-tiles-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"></div>
+          </div>
+        </section>
+
+        <section id="catalog-section" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10 pb-6 border-b border-brand-border">
+            <div>
+              <h2 id="catalog-title" class="text-2xl sm:text-3xl font-serif font-bold text-white">Curated Masterpieces</h2>
+              <p id="catalog-subtitle" class="text-xs uppercase tracking-widest text-brand-silver-dark mt-1">Showing all luxury items</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-xs uppercase tracking-wider text-brand-silver-dark">Sort:</span>
+              <select id="sort-select" onchange="handleSortChange()" class="bg-neutral-900 border border-brand-border text-white text-xs rounded px-3 py-2 focus:outline-none focus:border-brand-silver">
+                <option value="default">Default</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="alpha">Alphabetical (A–Z)</option>
+              </select>
+            </div>
+          </div>
+          <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8"></div>
+          <div id="pagination-container" class="flex flex-wrap items-center justify-center gap-2 mt-16"></div>
+        </section>
+
+        <section class="bg-neutral-900 border-t border-brand-border py-16">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-6"><div class="w-12 h-12 mx-auto rounded-full bg-neutral-800 flex items-center justify-center mb-4 text-brand-silver"><i class="fa-solid fa-scissors text-xl"></i></div><h3 class="font-serif text-lg font-bold text-white mb-2">Bespoke Tailoring</h3><p class="text-xs text-brand-silver-dark leading-relaxed">Crafted individually by master artisans using premium Italian and English wools, silks, and cashmere.</p></div>
+            <div class="p-6"><div class="w-12 h-12 mx-auto rounded-full bg-neutral-800 flex items-center justify-center mb-4 text-brand-silver"><i class="fa-solid fa-shield-halved text-xl"></i></div><h3 class="font-serif text-lg font-bold text-white mb-2">Guaranteed Authenticity</h3><p class="text-xs text-brand-silver-dark leading-relaxed">Every timepiece, gem-set accessory, and leather creation comes with a certified certificate of origin.</p></div>
+            <div class="p-6"><div class="w-12 h-12 mx-auto rounded-full bg-neutral-800 flex items-center justify-center mb-4 text-brand-silver"><i class="fa-solid fa-truck-fast text-xl"></i></div><h3 class="font-serif text-lg font-bold text-white mb-2">Concierge Delivery</h3><p class="text-xs text-brand-silver-dark leading-relaxed">White-glove secure door delivery across Lagos, Abuja, Port Harcourt, and international hubs.</p></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ABOUT -->
+      <div id="page-about" class="page-view hidden animate-fade-in py-16 max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12">
+          <span class="text-xs uppercase tracking-[0.3em] text-brand-silver-dark">Heritage & Craft</span>
+          <h1 class="text-3xl sm:text-4xl font-serif font-bold text-white mt-2">The Story of His Touch</h1>
+        </div>
+        <div class="space-y-12 text-brand-silver text-sm sm:text-base leading-relaxed">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4">
+              <h3 class="text-xl sm:text-2xl font-serif font-bold text-white">Uncompromising Elegance</h3>
+              <p>Founded in the heart of Lagos with ateliers extending across international fashion capitals, <strong>HIS TOUCH</strong> was born out of a singular vision: to provide Nigeria's and Africa's elite gentlemen with sartorial creations that command presence without speaking a word.</p>
+              <p>We believe true luxury is tactile. From the weighted drape of a double-breasted tuxedo to the mirror-polished patina of artisanal calfskin loafers, every piece carries the imprint of master craftsmanship.</p>
+            </div>
+            <div class="rounded-lg overflow-hidden border border-brand-border h-64 sm:h-80"><img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&q=80&w=800" alt="Tailoring Ateliers" class="w-full h-full object-cover"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center pt-8">
+            <div class="rounded-lg overflow-hidden border border-brand-border h-64 sm:h-80 order-2 md:order-1"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800" alt="Craftsmanship" class="w-full h-full object-cover"></div>
+            <div class="space-y-4 order-1 md:order-2">
+              <h3 class="text-xl sm:text-2xl font-serif font-bold text-white">Distinguished Materials</h3>
+              <p>Our sourcing team travels to Biella, Italy, and Savile Row, London, to handpick rare vicuña wools, 18-karat gold hardware, and pristine crocodile hides. Each accessory is subjected to rigorous quality audits before earning the HIS TOUCH signature emblem.</p>
+              <p>Whether you are stepping into a boardroom in Victoria Island or attending a state gala, His Touch ensures your presence is unforgettable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQS -->
+      <div id="page-faqs" class="page-view hidden animate-fade-in py-16 max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12">
+          <span class="text-xs uppercase tracking-[0.3em] text-brand-silver-dark">Client Assistance</span>
+          <h1 class="text-3xl sm:text-4xl font-serif font-bold text-white mt-2">Frequently Asked Questions</h1>
+        </div>
+        <div class="space-y-4" id="faq-accordion"></div>
+      </div>
+
+      <!-- LOCATIONS -->
+      <div id="page-locations" class="page-view hidden animate-fade-in py-16 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12">
+          <span class="text-xs uppercase tracking-[0.3em] text-brand-silver-dark">Flagship Ateliers & Showrooms</span>
+          <h1 class="text-3xl sm:text-4xl font-serif font-bold text-white mt-2">Our Locations</h1>
+        </div>
+        <div id="locations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+      </div>
+
+      <!-- CONTACT -->
+      <div id="page-contact" class="page-view hidden animate-fade-in py-16 max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12">
+          <span class="text-xs uppercase tracking-[0.3em] text-brand-silver-dark">Get in Touch</span>
+          <h1 class="text-3xl sm:text-4xl font-serif font-bold text-white mt-2">Concierge & Support</h1>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div class="space-y-6">
+            <div class="bg-neutral-900 border border-brand-border p-6 rounded-lg">
+              <h3 class="font-serif text-lg font-bold text-white mb-2">Direct Telephone / WhatsApp</h3>
+              <p class="text-xs text-brand-silver-dark mb-4">Our concierge is available for immediate inquiries and bespoke consultations.</p>
+              <div class="space-y-3">
+                <a href="tel:09041287041" class="flex items-center gap-3 text-white hover:text-brand-accent transition text-sm font-medium"><i class="fa-solid fa-phone text-brand-silver"></i> 0904 128 7041</a>
+                <a href="https://wa.me/2349041287041" target="_blank" rel="noopener" class="flex items-center gap-3 text-white hover:text-green-400 transition text-sm font-medium"><i class="fa-brands fa-whatsapp text-green-500 text-lg"></i> Click to Chat on WhatsApp</a>
+              </div>
+            </div>
+            <div class="bg-neutral-900 border border-brand-border p-6 rounded-lg">
+              <h3 class="font-serif text-lg font-bold text-white mb-2">Email Assistance</h3>
+              <p class="text-xs text-brand-silver-dark mb-2">For bespoke orders and press inquiries:</p>
+              <a href="mailto:concierge@histouch.com" class="text-sm text-white hover:underline">concierge@histouch.com</a>
+            </div>
+          </div>
+          <div class="bg-neutral-900 border border-brand-border p-6 sm:p-8 rounded-lg">
+            <h3 class="font-serif text-xl font-bold text-white mb-6">Send a Message</h3>
+            <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+              <div><label class="block text-xs uppercase tracking-wider text-brand-silver-dark mb-1">Your Name</label><input type="text" required class="w-full bg-black border border-brand-border rounded px-4 py-3 text-white text-sm focus:outline-none focus:border-brand-silver" placeholder="Chief Executive"></div>
+              <div><label class="block text-xs uppercase tracking-wider text-brand-silver-dark mb-1">Email or Phone</label><input type="text" required class="w-full bg-black border border-brand-border rounded px-4 py-3 text-white text-sm focus:outline-none focus:border-brand-silver" placeholder="contact@domain.com"></div>
+              <div><label class="block text-xs uppercase tracking-wider text-brand-silver-dark mb-1">Message</label><textarea required rows="4" class="w-full bg-black border border-brand-border rounded px-4 py-3 text-white text-sm focus:outline-none focus:border-brand-silver" placeholder="Inquiry regarding custom tailoring..."></textarea></div>
+              <button type="submit" class="w-full bg-white text-black font-semibold uppercase text-xs tracking-widest py-3.5 rounded hover:bg-brand-silver transition">Send Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHIPPING & POLICY -->
+      <div id="page-shipping" class="page-view hidden animate-fade-in py-16 max-w-4xl mx-auto px-4 sm:px-6">
+        <h1 class="text-3xl font-serif font-bold text-white mb-6">Shipping & Delivery Information</h1>
+        <div class="space-y-4 text-xs sm:text-sm text-brand-silver leading-relaxed">
+          <p>At HIS TOUCH, we provide secure, white-glove delivery across all Nigerian states and international destinations.</p>
+          <h3 class="font-serif text-lg text-white pt-4">Delivery Timelines</h3>
+          <ul class="list-disc pl-5 space-y-2">
+            <li><strong>Lagos & Environs:</strong> 24–48 hours for ready-to-wear items.</li>
+            <li><strong>Other Nigerian States (Abuja, PH, Ibadan, etc.):</strong> 2–4 business days via insured courier.</li>
+            <li><strong>Bespoke Tailoring:</strong> Requires 5–7 business days for hand-finishing prior to dispatch.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="page-policy" class="page-view hidden animate-fade-in py-16 max-w-4xl mx-auto px-4 sm:px-6">
+        <h1 class="text-3xl font-serif font-bold text-white mb-6">Privacy Policy & Terms of Service</h1>
+        <div class="space-y-4 text-xs sm:text-sm text-brand-silver leading-relaxed">
+          <p>Your privacy and confidentiality are of paramount importance to HIS TOUCH. All data transmitted are strictly protected.</p>
+          <h3 class="font-serif text-lg text-white pt-4">Returns & Exchanges</h3>
+          <p>Unworn ready-to-wear items in original packaging may be exchanged within 7 days of delivery. Bespoke tailored garments are custom-crafted to your specific dimensions and are non-refundable unless subject to tailoring adjustments.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-neutral-950 border-t border-brand-border text-brand-silver-dark py-12 mt-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-neutral-900 border border-brand-silver/30 flex items-center justify-center"><span class="font-serif font-bold text-sm text-white">H</span></div>
+            <span class="font-serif text-base font-bold tracking-widest text-white uppercase">His Touch</span>
+          </div>
+          <p class="text-xs leading-relaxed">Absolute luxury in tailoring, horology, and gentlemen's accessories. Crafted for the distinguished.</p>
+          <div class="flex gap-4 text-white text-base">
+            <a href="#" class="hover:text-brand-silver"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="hover:text-brand-silver"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="hover:text-brand-silver"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-serif text-white text-sm font-bold uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-xs">
+            <li><button onclick="navigateTo('home')" class="hover:text-white transition">Home Shop</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-white transition">About Our Heritage</button></li>
+            <li><button onclick="navigateTo('faqs')" class="hover:text-white transition">Client FAQs</button></li>
+            <li><button onclick="navigateTo('locations')" class="hover:text-white transition">Flagship Locations</button></li>
+            <li><button onclick="navigateTo('contact')" class="hover:text-white transition">Concierge Contact</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-serif text-white text-sm font-bold uppercase tracking-wider mb-4">Client Policies</h4>
+          <ul class="space-y-2 text-xs">
+            <li><button onclick="navigateTo('shipping')" class="hover:text-white transition">Shipping & Delivery</button></li>
+            <li><button onclick="navigateTo('policy')" class="hover:text-white transition">Returns & Exchanges</button></li>
+            <li><button onclick="navigateTo('policy')" class="hover:text-white transition">Privacy Policy</button></li>
+            <li><button onclick="navigateTo('policy')" class="hover:text-white transition">Terms of Service</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-serif text-white text-sm font-bold uppercase tracking-wider mb-4">Concierge Desk</h4>
+          <p class="text-xs mb-3">Direct line for bespoke appointments & orders:</p>
+          <p class="text-sm font-semibold text-white mb-2">0904 128 7041</p>
+          <a href="https://wa.me/2349041287041" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs text-green-400 hover:underline"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp Click-to-Chat</a>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-brand-border/40 text-center text-[11px]">
+        <p>&copy; 2026 HIS TOUCH Luxury Brand. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- CART DRAWER -->
+<div id="cart-drawer" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex justify-end">
+  <div class="w-full max-w-md bg-neutral-950 border-l border-brand-border h-full flex flex-col p-4 sm:p-6 shadow-2xl">
+    <div class="flex items-center justify-between pb-4 border-b border-brand-border">
+      <div class="flex items-center gap-3"><i class="fa-solid fa-bag-shopping text-white text-lg"></i><h2 class="font-serif text-xl font-bold text-white tracking-wide">Your Shopping Bag</h2></div>
+      <button onclick="closeCartDrawer()" class="text-zinc-400 hover:text-white p-2 text-lg"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div id="cart-items-container" class="flex-1 overflow-y-auto py-4 space-y-4"></div>
+    <div class="pt-4 border-t border-brand-border space-y-3">
+      <div class="flex justify-between text-xs text-brand-silver-dark uppercase tracking-wider"><span>Subtotal</span><span id="cart-subtotal">₦0</span></div>
+      <div id="december-discount-row" class="flex justify-between text-xs text-brand-accent uppercase tracking-wider hidden"><span>December Sale (10% Off over ₦500k)</span><span id="cart-discount">-₦0</span></div>
+      <div class="flex justify-between text-base font-bold text-white pt-2 border-t border-brand-border/40"><span>Total</span><span id="cart-total" class="text-brand-silver">₦0</span></div>
+      
+      <!-- PAYMENT INSTRUCTIONS -->
+      <div class="bg-neutral-900 border border-brand-border/80 p-4 rounded-lg mt-4 space-y-2 text-center shadow-inner">
+        <p class="font-serif text-xs uppercase tracking-widest text-brand-accent font-semibold">Payment Instructions</p>
+        <p class="text-xs text-white leading-relaxed">
+          Payment should be made to this number: <br><strong class="text-sm font-bold text-brand-silver tracking-wider">7031950811</strong>
+        </p>
+        <p class="text-xs text-brand-silver-dark pt-1 leading-relaxed">
+          Proof of payment should be sent to this WhatsApp number: <br>
+          <a href="https://wa.me/2349041287041" target="_blank" rel="noopener" class="text-green-400 hover:underline font-semibold inline-flex items-center gap-1.5 mt-1 text-sm">
+            <i class="fa-brands fa-whatsapp"></i> 0904 128 7041
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SEARCH MODAL -->
+<div id="search-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex flex-col p-4 sm:p-6 md:p-12">
+  <div class="max-w-3xl mx-auto w-full">
+    <div class="flex justify-end mb-4"><button onclick="closeSearchModal()" class="text-zinc-400 hover:text-white text-2xl p-2"><i class="fa-solid fa-xmark"></i></button></div>
+    <div class="relative">
+      <i class="fa-solid fa-magnifying-glass absolute left-4 top-4 text-brand-silver-dark text-lg"></i>
+      <input type="text" id="search-input" oninput="handleSearchInput(event)" class="w-full bg-neutral-900 border border-brand-border rounded-xl pl-12 pr-4 py-4 text-white text-base focus:outline-none focus:border-brand-silver shadow-2xl" placeholder="Search suits, watches, loafers, rings...">
+    </div>
+    <div id="search-results-container" class="mt-6 max-h-[60vh] overflow-y-auto space-y-3"></div>
+  </div>
+</div>
+
+<!-- WISHLIST MODAL -->
+<div id="wishlist-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex flex-col p-4 sm:p-6 md:p-12">
+  <div class="max-w-3xl mx-auto w-full bg-neutral-950 border border-brand-border rounded-xl p-4 sm:p-6 flex flex-col max-h-[85vh]">
+    <div class="flex items-center justify-between pb-4 border-b border-brand-border">
+      <h2 class="font-serif text-xl font-bold text-white">Your Saved Wishlist</h2>
+      <button onclick="closeWishlistModal()" class="text-zinc-400 hover:text-white text-xl"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div id="wishlist-items-container" class="flex-1 overflow-y-auto py-4 space-y-4"></div>
+  </div>
+</div>
+
+<!-- QUICK VIEW MODAL -->
+<div id="quickview-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+  <div class="bg-neutral-950 border border-brand-border max-w-2xl w-full rounded-xl overflow-hidden shadow-2xl relative animate-fade-in">
+    <button onclick="closeQuickView()" class="absolute top-4 right-4 text-zinc-400 hover:text-white text-xl z-10 p-2"><i class="fa-solid fa-xmark"></i></button>
+    <div id="quickview-content" class="grid grid-cols-1 md:grid-cols-2"></div>
+  </div>
+</div>
+
+<script>
+/* ===== SAFE STORAGE HELPERS ===== */
+function loadJSON(key, fallback) {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : fallback;
+  } catch (e) { return fallback; }
+}
+function saveJSON(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+}
+
+/* ===== STRICT CATEGORY-MATCHED LUXURY IMAGE POOLS ===== */
+const CATEGORIES = ["Suits","Shirts","Suit Pants","Belts","Rings","Suit Brooches","Shoes","Sandals","Glasses and Spectacles","Wrist Watches","Ties"];
+
+const U = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=80&w=800`;
+const CATEGORY_IMAGES = {
+  "Suits": [
+    U("1594938298603-c8148c4dae35"),
+    U("1507679799987-c73779587ccf"),
+    U("1593030761757-71fae45fa0e7"),
+    U("1617137984095-74e4e5e3613f"),
+    U("1556905055-8f358a7a47b2")
+  ],
+  "Shirts": [
+    U("1621452773781-0f992fd1f5cb"),
+    U("1602810318383-e386cc2a3ccf"),
+    U("1598033129183-c4f50c736f10"),
+    U("1521572267360-ee0c2909d518")
+  ],
+  "Suit Pants": [
+    U("1624378439575-d8705ad7ae80"),
+    U("1479064555552-3ef4979f8908"),
+    U("1594938298603-c8148c4dae35")
+  ],
+  "Belts": [
+    U("1553062407-98eeb64c6a62"),
+    U("1622560480605-d83c853bc5c3"),
+    U("1624378439575-d8705ad7ae80")
+  ],
+  "Rings": [
+    U("1605100804763-247f67b3557e"),
+    U("1603561591411-07134e71a2a9"),
+    U("1515562141207-7a88fb7ce338")
+  ],
+  "Suit Brooches": [
+    U("1599643478518-a784e5dc4c8f"),
+    U("1535632066927-ab7c9ab60908"),
+    U("1515562141207-7a88fb7ce338")
+  ],
+  "Shoes": [
+    U("1533867617858-e7d97e0afd8b"),
+    U("1614252235316-8c857d38b5f4"),
+    U("1560769629-975ec94e6a86"),
+    U("1543163521-1bf539c55dd2")
+  ],
+  "Sandals": [
+    U("1603808033192-082d6919d3e1"),
+    U("1543163521-1bf539c55dd2"),
+    U("1607522370275-f14206abe5d3")
+  ],
+  "Glasses and Spectacles": [
+    U("1511499767150-a48a237f0083"),
+    U("1574258495973-f010dfbb5371"),
+    U("1508296695146-257a814070b4")
+  ],
+  "Wrist Watches": [
+    U("1523275335684-37898b6baf30"),
+    U("1524592094714-0f0654e20314"),
+    U("1539874754764-5a96559165b0")
+  ],
+  "Ties": [
+    U("1589756823615-99d749455f4d"),
+    U("1617137984095-74e4e5e3613f"),
+    U("1598033129183-c4f50c736f10")
+  ]
+};
+
+// [name, category, price (₦), description]
+const RAW_PRODUCTS = [
+ ["Savile Row Midnight Tuxedo","Suits",650000,"Impeccable Italian wool double-breasted tuxedo with satin lapels."],
+ ["Executive Charcoal Pinstripe Suit","Suits",580000,"Sharply tailored three-piece suit crafted from premium British worsted wool."],
+ ["Royal Navy Ceremonial Suit","Suits",720000,"Deep royal navy wool suit engineered for high-profile galas and board meetings."],
+ ["Vicuña Blend Masterpiece Suit","Suits",950000,"Ultra-luxurious rare vicuña blend fabric with hand-stitched silk lining."],
+ ["Pearl Grey Summer Suit","Suits",490000,"Lightweight breathable linen-wool blend tailored for upscale daytime events."],
+ ["Black Tie Velvet Dinner Jacket","Suits",580000,"Plush black cotton velvet jacket with contrast silk peak lapels."],
+ ["Bespoke Glen Plaid Suit","Suits",610000,"Classic Glen check pattern with subtle silver threading throughout."],
+ ["Double-Breasted Cashmere Suit","Suits",820000,"Pure cashmere fabric offering peerless softness and structured drape."],
+
+ ["Egyptian Cotton Executive Shirt","Shirts",95000,"Crisp white 200s double-ply Egyptian cotton with mother-of-pearl buttons."],
+ ["French Cuff Formal Dress Shirt","Shirts",110000,"Tailored fit dress shirt designed specifically for cufflinks."],
+ ["Midnight Black Twill Shirt","Shirts",98000,"Deep black silk-cotton blend shirt for evening sophistication."],
+ ["Sky Blue Executive Striped Shirt","Shirts",105000,"Subtle silver-blue bengal stripes on luxury pinpoint cotton."],
+ ["Mandarin Collar Linen Shirt","Shirts",85000,"Relaxed yet refined mandarin collar shirt for upscale casual affairs."],
+ ["Platinum Grey Dress Shirt","Shirts",102000,"Lustrous platinum sheen cotton shirt with spread collar."],
+ ["Royal Club Silk-Blend Shirt","Shirts",125000,"Silk and cotton blend offering featherlight luxury against the skin."],
+ ["Hand-Embroidered Gala Shirt","Shirts",145000,"Featuring delicate silver thread embroidery along the placket."],
+
+ ["Tailored Wool Pleated Trousers","Suit Pants",180000,"Classic double-pleated trousers with side adjuster buckles."],
+ ["Slim-Fit Evening Dress Pants","Suit Pants",165000,"Sleek flat-front trousers with satin side braiding."],
+ ["Charcoal Worsted Wool Trousers","Suit Pants",175000,"Versatile charcoal trousers tailored for immaculate drape."],
+ ["Cashmere-Blend Luxury Slacks","Suit Pants",210000,"Sumptuous cashmere wool blend designed for absolute comfort."],
+ ["Midnight Navy Formal Trousers","Suit Pants",170000,"Deep navy trousers crafted from high-twist tropical wool."],
+ ["Pinstripe Executive Trousers","Suit Pants",190000,"Crisp pinstripes matching elite corporate aesthetics."],
+ ["Summer Linen Tailored Pants","Suit Pants",155000,"Pure Irish linen trousers for effortless warm-weather style."],
+ ["Midnight Black Tuxedo Pants","Suit Pants",195000,"Immaculate tuxedo trousers with satin galon striping."],
+
+ ["Alligator Leather Belt with Silver Buckle","Belts",140000,"Genuine Nile crocodile leather with solid sterling silver monogram buckle."],
+ ["Reversible Calfskin Executive Belt","Belts",95000,"Black on one side, espresso brown on the reverse, with polished palladium buckle."],
+ ["Suede Dress Belt in Charcoal","Belts",88000,"Supple Italian suede belt with brushed silver hardware."],
+ ["Ostrich Quill Luxury Belt","Belts",160000,"Exotic quill-patterned ostrich leather with artisan buckle."],
+ ["Matte Black Calfskin Belt","Belts",85000,"Minimalist matte black leather belt for formal suiting."],
+ ["Woven Leather Artisan Belt","Belts",92000,"Hand-braided supple calfskin leather with gunmetal buckle."],
+ ["Monogram Embossed Leather Belt","Belts",105000,"Subtly embossed HIS TOUCH monogram across full-grain leather."],
+ ["Bridle Leather Heritage Belt","Belts",99000,"Rugged yet refined heavy bridle leather designed to last a lifetime."],
+
+ ["18K White Gold Signet Ring","Rings",320000,"Solid 18-karat white gold signet ring with brushed top finish."],
+ ["Sterling Silver Diamond-Accented Ring","Rings",250000,"Solid 925 sterling silver band set with genuine black diamonds."],
+ ["Platinum Executive Band","Rings",410000,"Heavyweight pure platinum band with high-polish beveled edges."],
+ ["Onyx Inlay Signet Ring","Rings",280000,"Natural black onyx stone set within polished sterling silver."],
+ ["Titanium Geometric Band","Rings",180000,"Aircraft-grade matte titanium ring with silver laser engravings."],
+ ["Yellow & White Gold Two-Tone Ring","Rings",350000,"Interlocking 18k yellow and white gold modern luxury band."],
+ ["Vintage Engraved Silver Ring","Rings",210000,"Hand-carved vintage scrollwork across oxidized sterling silver."],
+ ["Sapphire Accent Statement Ring","Rings",390000,"Faceted deep blue sapphire bezel-set in platinum-plated silver."],
+
+ ["Sterling Silver Crown Brooch","Suit Brooches",75000,"Intricately detailed royal crown lapel pin in polished sterling silver."],
+ ["Crystal Panther Lapel Pin","Suit Brooches",85000,"Panther motif encrusted with pavé crystals and emerald eyes."],
+ ["Artisan Sword & Shield Brooch","Suit Brooches",90000,"Symbolizing strength and nobility, crafted in brushed silver and gold."],
+ ["Minimalist Silver Bar Brooch","Suit Brooches",65000,"Clean geometric silver bar with hanging chain detail for lapels."],
+ ["Pearl & Silver Floral Brooch","Suit Brooches",82000,"Freshwater cultured pearl centerpiece surrounded by silver petals."],
+ ["Eagle Wing Lapel Pin","Suit Brooches",78000,"Detailed feathered eagle wing crafted in oxidized silver."],
+ ["Diamond Cluster Star Brooch","Suit Brooches",115000,"Eight-point celestial starburst set with sparkling crystals."],
+ ["Monogram Crest Lapel Pin","Suit Brooches",70000,"Custom-engraved 'HT' crest in polished rhodium-plated silver."],
+
+ ["Milano Tassel Leather Loafers","Shoes",220000,"Handcrafted Italian full-grain calfskin tassel loafers with leather soles."],
+ ["Velvet Evening Slippers with Crest","Shoes",195000,"Black velvet smoking slippers with gold embroidered royal crest."],
+ ["Bespoke Crocodile Skin Loafers","Shoes",480000,"Genuine Nile crocodile leather loafers for the ultimate statement of luxury."],
+ ["Patina Oxford Dress Shoes","Shoes",260000,"Hand-painted museum calf leather Oxford shoes with Goodyear welt."],
+ ["Suede Bit Loafers in Tobacco","Shoes",210000,"Supple Italian suede loafers with polished silver horsebit hardware."],
+ ["Monk Strap Executive Shoes","Shoes",250000,"Double monk strap leather shoes in deep black with silver buckles."],
+ ["Woven Leather Summer Loafers","Shoes",205000,"Intricately woven leather slip-ons offering supreme ventilation and style."],
+ ["Patent Tuxedo Court Shoes","Shoes",230000,"High-gloss patent leather shoes designed for black tie galas."],
+
+ ["Artisanal Leather Executive Sandals","Sandals",85000,"Hand-stitched premium cowhide leather sandals with cushioned footbed."],
+ ["Monogram Embossed Sandals","Sandals",92000,"Luxury leather sandals featuring embossed HIS TOUCH insignia."],
+ ["Cross-Strap Calfskin Sandals","Sandals",88000,"Sophisticated cross-strap design crafted from supple brown leather."],
+ ["Minimalist Black Slide Sandals","Sandals",79000,"Sleek wide-band black leather slides for effortless resort wear."],
+ ["Royal Suede Comfort Sandals","Sandals",95000,"Soft Italian suede straps lined with ultra-plush leather padding."],
+ ["Buckled Senator Leather Sandals","Sandals",99000,"Traditional senator-style luxury sandals with secure silver buckle."],
+ ["Exotic Ostrich Leather Sandals","Sandals",140000,"Crafted from genuine ostrich leather for elite distinction."],
+ ["Two-Tone Executive Sandals","Sandals",90000,"Black and cognac two-tone leather construction with durable soles."],
+
+ ["Titanium Aviator Sunglasses","Glasses and Spectacles",170000,"Featherlight titanium frames with polarized gradient anti-glare lenses."],
+ ["Classic Horn-Rimmed Spectacles","Glasses and Spectacles",150000,"Sophisticated optical frames crafted from Italian acetate and metal."],
+ ["Gold-Trimmed Round Sunglasses","Glasses and Spectacles",185000,"Vintage round frames with 18k gold plating and smoke lenses."],
+ ["Executive Square Optical Frames","Glasses and Spectacles",160000,"Bold square frames engineered for boardroom presence."],
+ ["Silver Mirrored Wayfarer Shades","Glasses and Spectacles",155000,"Iconic wayfarer silhouette featuring striking silver mirror coatings."],
+ ["Carbon Fiber Lightweight Specs","Glasses and Spectacles",195000,"Aerospace carbon fiber frames offering unmatched durability and lightness."],
+ ["Gradient Driving Sunglasses","Glasses and Spectacles",165000,"Optimized contrast lenses designed for precision driving conditions."],
+ ["Tortoiseshell Elite Spectacles","Glasses and Spectacles",150000,"Hand-polished tortoiseshell acetate with reinforced German hinges."],
+
+ ["Chronograph Platinum Watch","Wrist Watches",1250000,"Swiss automatic movement housed in solid platinum with sapphire crystal."],
+ ["Skeleton Dial Automatic Timepiece","Wrist Watches",980000,"Exposed mechanical skeleton movement with alligator leather strap."],
+ ["Rose Gold Dress Watch","Wrist Watches",1100000,"18k rose gold case with minimalist silver sunburst dial and brown strap."],
+ ["Midnight Black Diver Chronograph","Wrist Watches",850000,"Ceramic bezel, 300m water resistance, and luminous silver markers."],
+ ["Minimalist Steel Mesh Watch","Wrist Watches",450000,"Ultra-slim stainless steel case with adjustable Milanese mesh band."],
+ ["Dual-Time GMT Masterpiece","Wrist Watches",1350000,"Tracking multiple time zones with flawless Swiss precision engineering."],
+ ["Classic Roman Dial Timepiece","Wrist Watches",790000,"Timeless white dial with black Roman numerals and blue steel hands."],
+ ["Diamond Bezel Luxury Watch","Wrist Watches",1850000,"Encrusted with VVS diamonds along the bezel with automatic movement."],
+
+ ["Handmade Italian Silk Jacquard Tie","Ties",45000,"Pure silk jacquard tie with intricate silver paisley motifs."],
+ ["Solid Navy Grenadine Silk Tie","Ties",48000,"Textured grenadine weave crafted in Como, Italy."],
+ ["Silver Satin Formal Necktie","Ties",42000,"Lustrous silver satin tie designed for weddings and black tie events."],
+ ["Executive Striped Silk Tie","Ties",46000,"Classic diagonal silver and charcoal stripes on heavy silk twill."],
+ ["Cashmere Knit Necktie","Ties",52000,"Luxurious knitted cashmere tie with square bottom finish."],
+ ["Black Silk Bow Tie & Pocket Square Set","Ties",55000,"Self-tie silk bow tie paired with a matching hand-rolled pocket square."],
+ ["Burgundy & Silver Geometric Tie","Ties",45000,"Rich burgundy silk patterned with subtle silver geometric diamonds."],
+ ["Gold Thread Embroidered Silk Tie","Ties",65000,"Hand-embroidered subtle gold and silver crest motifs along the blade."]
+];
+
+// Build product objects safely mapped to exact category image pools
+const _imgIndex = {};
+const PRODUCTS_DATA = RAW_PRODUCTS.map(([name, category, price, desc], i) => {
+  const pool = CATEGORY_IMAGES[category] || [U("1594938298603-c8148c4dae35")];
+  _imgIndex[category] = (_imgIndex[category] || 0);
+  const image = pool[_imgIndex[category]++ % pool.length];
+  return { id: i + 1, name, category, price, desc, image };
+});
+
+const FAQS = [
+  ["How do custom tailoring and sizing work?","For custom suits and trousers, our master tailors in Ikeja or Ibadan can schedule a private home or office fitting. Alternatively, you may consult our detailed size guide or provide exact measurements during checkout."],
+  ["What payment methods are supported?","Payments are made via direct bank transfer to our official account (7031950811), with payment receipts shared instantly via WhatsApp (0904 128 7041)."],
+  ["How does the December Sale promo work?","Every cart subtotal exceeding ₦500,000 automatically receives an instant 10% discount applied at checkout. No promo code is required."],
+  ["What is the delivery timeline for orders?","Standard ready-to-wear items are dispatched within 24–48 hours. Bespoke tailored suits require 5–7 business days for final hand-finishing before white-glove delivery."],
+  ["Are all luxury watches and jewelry authentic?","Absolutely. All timepieces, 18k gold rings, and brooches are 100% authentic, accompanied by official serial numbers, warranty cards, and tamper-proof certificates."]
+];
+
+const LOCATIONS = [
+  ["Flagship Store","Ikeja, Lagos","GRA Ikeja, Lagos State. Featuring our full bespoke tailoring suite and private VIP fitting salon.","Mon – Sat: 9am – 8pm","Ikeja Atelier"],
+  ["Showroom","Ibadan, Oyo State","Bodija GRA, Ibadan. Showcasing our curated selection of luxury watches, loafers, and ready-to-wear suits.","Mon – Sat: 10am – 7pm","Ibadan Showroom"],
+  ["Atelier Hub","Osogbo, Osun State","Commercial Avenue, Osogbo. Regional styling consultation and direct trunk-show delivery hub.","Mon – Fri: 9am – 6pm","Osogbo Hub"],
+  ["Boutique","Ado-Ekiti, Ekiti State","Mobil Ring Road, Ado-Ekiti. Private appointments for custom accessories and formal attire.","Mon – Sat: 9am – 6pm","Ado-Ekiti Boutique"],
+  ["Showroom","Owerri, Imo State","Douglas Road / Wetheral Axis, Owerri. Featuring fine timepieces, Italian leather loafers, and silk ties.","Mon – Sat: 9am – 7pm","Owerri Showroom"],
+  ["Regional Flagship","Port Harcourt, Rivers","GRA Phase 2, Port Harcourt. Full executive concierge, luxury suit fittings, and exclusive jewelry collections.","Mon – Sat: 9am – 8pm","Port Harcourt Flagship"]
+];
+
+const FALLBACK_IMG = "data:image/svg+xml;utf8," + encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect width="100%" height="100%" fill="#1a1a1a"/><text x="50%" y="52%" fill="#8a8a8a" font-family="Georgia,serif" font-size="64" text-anchor="middle">H</text></svg>'
+);
+const IMG_ERR = `onerror="this.onerror=null;this.src=FALLBACK_IMG"`;
+
+/* ===== STATE ===== */
+let cart = loadJSON('histouch_cart', []);
+let wishlist = loadJSON('histouch_wishlist', []);
+let currentCategory = 'All';
+let currentSort = 'default';
+let currentPage = 1;
+const itemsPerPage = 12;
+
+/* ===== INIT ===== */
+document.addEventListener('DOMContentLoaded', () => {
+  initSlideshows();
+  initCategoriesNav();
+  renderFaqs();
+  renderLocations();
+  updateCartUI();
+  updateWishlistUI();
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeCartDrawer(); closeSearchModal(); closeWishlistModal(); closeQuickView(); }
+  });
+});
+
+/* ===== SLIDESHOWS ===== */
+function initSlideshows() {
+  document.querySelectorAll('.slideshow').forEach(box => {
+    const slides = box.querySelectorAll('.slide-bg');
+    if (slides.length < 2) return;
+    let i = 0;
+    setInterval(() => {
+      slides[i].classList.remove('active');
+      i = (i + 1) % slides.length;
+      slides[i].classList.add('active');
+    }, 4000);
+  });
+}
+
+/* ===== ENTER ATELIER FROM WELCOME ===== */
+function enterMainApp() {
+  const welcome = document.getElementById('view-welcome');
+  const main = document.getElementById('view-main');
+  if (welcome) welcome.classList.add('hidden');
+  if (main) {
+    main.classList.remove('hidden');
+    main.classList.add('flex');
+  }
+  filterCategory('All');
+}
+
+/* ===== NAVIGATION ===== */
+function showPage(pageId) {
+  document.querySelectorAll('.page-view').forEach(el => el.classList.add('hidden'));
+  const target = document.getElementById(`page-${pageId}`);
+  if (target) target.classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function navigateTo(pageId) {
+  if (pageId === 'home') filterCategory('All');
+  else showPage(pageId);
+}
+function scrollToCatalog() {
+  const catSection = document.getElementById('catalog-section');
+  if (catSection) catSection.scrollIntoView({ behavior: 'smooth' });
+}
+function toggleMobileMenu() {
+  document.getElementById('mobile-menu').classList.toggle('-translate-x-full');
+}
+
+/* ===== CATEGORIES ===== */
+function initCategoriesNav() {
+  const dropdown = document.getElementById('dropdown-categories');
+  const mobileList = document.getElementById('mobile-categories-list');
+  const tiles = document.getElementById('category-tiles-grid');
+  dropdown.innerHTML = mobileList.innerHTML = tiles.innerHTML = '';
+  CATEGORIES.forEach((cat, i) => {
+    dropdown.innerHTML += `<button onclick="filterCategory(CATEGORIES[${i}])" class="w-full text-left px-4 py-2.5 text-xs uppercase hover:bg-neutral-800 text-brand-silver hover:text-white">${cat}</button>`;
+    mobileList.innerHTML += `<button onclick="filterCategory(CATEGORIES[${i}]); toggleMobileMenu();" class="text-left py-1.5 text-brand-silver hover:text-white uppercase truncate">${cat}</button>`;
+    tiles.innerHTML += `
+      <div onclick="filterCategory(CATEGORIES[${i}]); scrollToCatalog();" class="bg-neutral-900 border border-brand-border rounded-lg p-4 text-center cursor-pointer hover:border-brand-silver transition group">
+        <div class="w-10 h-10 mx-auto rounded-full bg-neutral-800 flex items-center justify-center mb-2 text-brand-silver group-hover:bg-white group-hover:text-black transition"><i class="fa-solid fa-gem text-xs"></i></div>
+        <span class="text-[11px] uppercase tracking-wider text-white font-medium block truncate">${cat}</span>
+      </div>`;
+  });
+}
+
+/* ===== CATALOG & FILTERING ===== */
+function filterCategory(cat) {
+  currentCategory = cat;
+  currentPage = 1;
+  document.getElementById('catalog-title').innerText = cat === 'All' ? 'Curated Masterpieces' : cat;
+  document.getElementById('catalog-subtitle').innerText = cat === 'All' ? 'Showing all luxury items' : `Showing luxury ${cat.toLowerCase()}`;
+  renderCatalog();
+  showPage('home');
+}
+function handleSortChange() {
+  currentSort = document.getElementById('sort-select').value;
+  currentPage = 1;
+  renderCatalog();
+}
+function renderCatalog() {
+  let items = currentCategory === 'All' ? [...PRODUCTS_DATA] : PRODUCTS_DATA.filter(p => p.category === currentCategory);
+  if (currentSort === 'price-low') items.sort((a, b) => a.price - b.price);
+  else if (currentSort === 'price-high') items.sort((a, b) => b.price - a.price);
+  else if (currentSort === 'alpha') items.sort((a, b) => a.name.localeCompare(b.name));
+
+  const totalPages = Math.ceil(items.length / itemsPerPage) || 1;
+  if (currentPage > totalPages) currentPage = totalPages;
+  const pageItems = items.slice((currentPage - 1) * itemsPerPage, currentPage * itemsPerPage);
+
+  const grid = document.getElementById('product-grid');
+  if (pageItems.length === 0) {
+    grid.innerHTML = `<div class="col-span-full text-center py-12 text-brand-silver-dark uppercase tracking-widest text-xs">No masterpieces found in this category.</div>`;
+    document.getElementById('pagination-container').innerHTML = '';
+    return;
+  }
+
+  grid.innerHTML = pageItems.map(p => {
+    const wished = wishlist.some(w => w.id === p.id);
+    return `
+      <div class="bg-neutral-900 border border-brand-border rounded-lg overflow-hidden group hover:border-brand-silver transition flex flex-col justify-between">
+        <div>
+          <div class="relative h-60 sm:h-64 overflow-hidden bg-neutral-950 cursor-pointer" onclick="openQuickView(${p.id})">
+            <img src="${p.image}" alt="${p.name}" ${IMG_ERR} loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <span class="absolute top-3 left-3 bg-black/70 backdrop-blur text-[10px] uppercase tracking-widest text-brand-silver px-2.5 py-1 rounded border border-brand-border">${p.category}</span>
+            <button onclick="event.stopPropagation(); toggleWishlist(${p.id});" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/60 backdrop-blur flex items-center justify-center text-white hover:bg-white hover:text-black transition">
+              <i class="fa-${wished ? 'solid' : 'regular'} fa-heart ${wished ? 'text-brand-accent' : ''}"></i>
+            </button>
+          </div>
+          <div class="p-4">
+            <h3 onclick="openQuickView(${p.id})" class="font-serif text-base font-bold text-white mb-1 cursor-pointer hover:text-brand-silver transition truncate">${p.name}</h3>
+            <p class="text-xs text-brand-silver-dark line-clamp-1 mb-3">${p.desc}</p>
+            <span class="text-sm font-semibold text-white tracking-wider">₦${p.price.toLocaleString()}</span>
+          </div>
+        </div>
+        <div class="p-4 pt-0">
+          <button onclick="addToCart(${p.id})" class="w-full bg-neutral-800 border border-brand-border text-white text-xs uppercase tracking-widest py-3 rounded hover:bg-white hover:text-black transition font-medium flex items-center justify-center gap-2"><i class="fa-solid fa-bag-shopping"></i> Add to Bag</button>
+        </div>
+      </div>`;
+  }).join('');
+
+  renderPagination(totalPages);
+}
+
+function renderPagination(totalPages) {
+  const box = document.getElementById('pagination-container');
+  if (totalPages <= 1) { box.innerHTML = ''; return; }
+  const base = 'px-3 py-2 bg-neutral-900 border border-brand-border text-white text-xs rounded';
+  const prevOff = currentPage === 1, nextOff = currentPage === totalPages;
+  let html = `<button ${prevOff ? 'disabled' : ''} onclick="changePage(${currentPage - 1})" class="${base} ${prevOff ? 'opacity-30 cursor-not-allowed' : 'hover:bg-neutral-800'}"><i class="fa-solid fa-chevron-left"></i></button>`;
+  for (let i = 1; i <= totalPages; i++) {
+    const active = i === currentPage;
+    html += `<button onclick="changePage(${i})" class="px-4 py-2 border text-xs rounded ${active ? 'bg-white text-black border-white font-bold' : 'bg-neutral-900 border-brand-border text-white hover:bg-neutral-800'}">${i}</button>`;
+  }
+  html += `<button ${nextOff ? 'disabled' : ''} onclick="changePage(${currentPage + 1})" class="${base} ${nextOff ? 'opacity-30 cursor-not-allowed' : 'hover:bg-neutral-800'}"><i class="fa-solid fa-chevron-right"></i></button>`;
+  box.innerHTML = html;
+}
+function changePage(p) {
+  currentPage = p;
+  renderCatalog();
+  scrollToCatalog();
+}
+
+/* ===== FAQ & LOCATIONS ===== */
+function renderFaqs() {
+  document.getElementById('faq-accordion').innerHTML = FAQS.map(([q, a]) => `
+    <div class="bg-neutral-900 border border-brand-border rounded-lg overflow-hidden">
+      <button onclick="toggleFaq(this)" class="w-full text-left p-4 sm:p-5 font-serif text-base sm:text-lg font-semibold text-white flex justify-between items-center gap-3">
+        <span>${q}</span><i class="fa-solid fa-chevron-down text-xs transition-transform flex-shrink-0"></i>
+      </button>
+      <div class="hidden p-4 sm:p-5 pt-3 text-xs text-brand-silver leading-relaxed border-t border-brand-border/40">${a}</div>
+    </div>`).join('');
+}
+function toggleFaq(btn) {
+  btn.nextElementSibling.classList.toggle('hidden');
+  btn.classList.toggle('faq-open');
+}
+function renderLocations() {
+  document.getElementById('locations-grid').innerHTML = LOCATIONS.map(([tag, city, addr, hours, label]) => `
+    <div class="bg-neutral-900 border border-brand-border rounded-lg p-6 flex flex-col justify-between">
+      <div>
+        <span class="text-[10px] uppercase tracking-widest text-brand-accent font-semibold">${tag}</span>
+        <h3 class="text-xl font-serif font-bold text-white mt-1 mb-3">${city}</h3>
+        <p class="text-xs text-brand-silver leading-relaxed mb-4">${addr}</p>
+      </div>
+      <div class="pt-4 border-t border-brand-border/40 text-xs text-brand-silver-dark flex items-center justify-between">
+        <span>${hours}</span>
+        <button onclick="alert('Viewing appointment requested for ${label}.')" class="text-white hover:underline">Book Visit</button>
+      </div>
+    </div>`).join('');
+}
+function handleContactSubmit(e) {
+  e.preventDefault();
+  alert('Your inquiry has been sent to our concierge desk. We will respond shortly.');
+  e.target.reset();
+}
+
+/* ===== QUICK VIEW ===== */
+function openQuickView(id) {
+  const p = PRODUCTS_DATA.find(x => x.id === id);
+  if (!p) return;
+  document.getElementById('quickview-content').innerHTML = `
+    <div class="h-64 md:h-full min-h-[300px]"><img src="${p.image}" alt="${p.name}" ${IMG_ERR} class="w-full h-full object-cover"></div>
+    <div class="p-6 sm:p-8 flex flex-col justify-between">
+      <div>
+        <span class="text-[10px] uppercase tracking-widest text-brand-silver-dark block mb-1">${p.category}</span>
+        <h2 class="font-serif text-xl sm:text-2xl font-bold text-white mb-3">${p.name}</h2>
+        <p class="text-xs sm:text-sm text-brand-silver leading-relaxed mb-6">${p.desc}</p>
+        <span class="text-lg sm:text-xl font-bold text-white block mb-6">₦${p.price.toLocaleString()}</span>
+      </div>
+      <div class="space-y-3">
+        <button onclick="addToCart(${p.id}); closeQuickView();" class="w-full bg-white text-black font-semibold uppercase text-xs tracking-widest py-3.5 rounded hover:bg-brand-silver transition">Add to Bag & View Bag</button>
+        <button onclick="closeQuickView()" class="w-full bg-neutral-900 border border-brand-border text-white font-semibold uppercase text-xs tracking-widest py-3 rounded hover:bg-neutral-800 transition">Continue Shopping</button>
+      </div>
+    </div>`;
+  document.getElementById('quickview-modal').classList.remove('hidden');
+}
+function closeQuickView() { document.getElementById('quickview-modal').classList.add('hidden'); }
+
+/* ===== CART & TOTALS ===== */
+function addToCart(id) {
+  const p = PRODUCTS_DATA.find(x => x.id === id);
+  if (!p) return;
+  const existing = cart.find(i => i.id === id);
+  if (existing) existing.quantity += 1;
+  else cart.push({ id: p.id, name: p.name, price: p.price, image: p.image, quantity: 1 });
+  saveJSON('histouch_cart', cart);
+  updateCartUI();
+  openCartDrawer();
+}
+function updateCartQuantity(id, delta) {
+  const item = cart.find(i => i.id === id);
+  if (!item) return;
+  item.quantity += delta;
+  if (item.quantity <= 0) cart = cart.filter(i => i.id !== id);
+  saveJSON('histouch_cart', cart);
+  updateCartUI();
+}
+function removeFromCart(id) {
+  cart = cart.filter(i => i.id !== id);
+  saveJSON('histouch_cart', cart);
+  updateCartUI();
+}
+function getTotals() {
+  const subtotal = cart.reduce((s, i) => s + i.price * i.quantity, 0);
+  const discount = subtotal > 500000 ? Math.round(subtotal * 0.10) : 0;
+  return { subtotal, discount, total: subtotal - discount };
+}
+function updateCartUI() {
+  const count = cart.reduce((s, i) => s + i.quantity, 0);
+  document.getElementById('cart-count-badge').innerText = count;
+  document.getElementById('floating-cart-badge').innerText = count;
+
+  const box = document.getElementById('cart-items-container');
+  box.innerHTML = cart.length === 0
+    ? `<div class="text-center py-12 text-brand-silver-dark uppercase tracking-widest text-xs">Your shopping bag is empty.</div>`
+    : cart.map(i => `
+      <div class="flex items-center gap-3 sm:gap-4 bg-neutral-900 border border-brand-border p-3 rounded-lg">
+        <img src="${i.image}" alt="${i.name}" ${IMG_ERR} class="w-14 h-14 sm:w-16 sm:h-16 object-cover rounded flex-shrink-0">
+        <div class="flex-1 min-w-0">
+          <h4 class="font-serif text-xs sm:text-sm font-bold text-white truncate">${i.name}</h4>
+          <span class="text-xs text-brand-silver-dark block">₦${i.price.toLocaleString()}</span>
+          <div class="flex items-center gap-3 mt-2">
+            <button onclick="updateCartQuantity(${i.id}, -1)" class="w-6 h-6 bg-neutral-800 text-white rounded hover:bg-neutral-700 flex items-center justify-center">-</button>
+            <span class="text-xs font-bold text-white">${i.quantity}</span>
+            <button onclick="updateCartQuantity(${i.id}, 1)" class="w-6 h-6 bg-neutral-800 text-white rounded hover:bg-neutral-700 flex items-center justify-center">+</button>
+          </div>
+        </div>
+        <button onclick="removeFromCart(${i.id})" class="text-zinc-500 hover:text-red-400 p-2"><i class="fa-solid fa-trash-can text-sm"></i></button>
+      </div>`).join('');
+
+  const { subtotal, discount, total } = getTotals();
+  document.getElementById('cart-subtotal').innerText = `₦${subtotal.toLocaleString()}`;
+  const row = document.getElementById('december-discount-row');
+  row.classList.toggle('hidden', discount === 0);
+  document.getElementById('cart-discount').innerText = `-₦${discount.toLocaleString()}`;
+  document.getElementById('cart-total').innerText = `₦${total.toLocaleString()}`;
+}
+function openCartDrawer() { document.getElementById('cart-drawer').classList.remove('hidden'); }
+function closeCartDrawer() { document.getElementById('cart-drawer').classList.add('hidden'); }
+
+/* ===== WISHLIST ===== */
+function toggleWishlist(id) {
+  const p = PRODUCTS_DATA.find(x => x.id === id);
+  if (!p) return;
+  const idx = wishlist.findIndex(w => w.id === id);
+  if (idx > -1) wishlist.splice(idx, 1);
+  else wishlist.push({ id: p.id, name: p.name, price: p.price, image: p.image });
+  saveJSON('histouch_wishlist', wishlist);
+  updateWishlistUI();
+  renderCatalog();
+}
+function updateWishlistUI() {
+  const badge = document.getElementById('wishlist-badge');
+  badge.classList.toggle('hidden', wishlist.length === 0);
+  badge.innerText = wishlist.length;
+
+  document.getElementById('wishlist-items-container').innerHTML = wishlist.length === 0
+    ? `<div class="text-center py-12 text-brand-silver-dark uppercase tracking-widest text-xs">Your wishlist is empty.</div>`
+    : wishlist.map(i => `
+      <div class="flex items-center gap-3 sm:gap-4 bg-neutral-900 border border-brand-border p-3 rounded-lg">
+        <img src="${i.image}" alt="${i.name}" ${IMG_ERR} class="w-14 h-14 sm:w-16 sm:h-16 object-cover rounded flex-shrink-0">
+        <div class="flex-1 min-w-0">
+          <h4 class="font-serif text-xs sm:text-sm font-bold text-white truncate">${i.name}</h4>
+          <span class="text-xs text-brand-silver-dark block">₦${i.price.toLocaleString()}</span>
+        </div>
+        <button onclick="moveToBag(${i.id})" class="bg-white text-black text-[10px] uppercase font-semibold px-3 py-2 rounded hover:bg-brand-silver flex-shrink-0">Move to Bag</button>
+        <button onclick="toggleWishlist(${i.id})" class="text-zinc-500 hover:text-red-400 p-2"><i class="fa-solid fa-trash-can"></i></button>
+      </div>`).join('');
+}
+function moveToBag(id) {
+  closeWishlistModal();
+  addToCart(id);
+  toggleWishlist(id);
+}
+function openWishlistModal() { updateWishlistUI(); document.getElementById('wishlist-modal').classList.remove('hidden'); }
+function closeWishlistModal() { document.getElementById('wishlist-modal').classList.add('hidden'); }
+
+/* ===== SEARCH ===== */
+function openSearchModal() {
+  document.getElementById('search-modal').classList.remove('hidden');
+  document.getElementById('search-input').focus();
+}
+function closeSearchModal() { document.getElementById('search-modal').classList.add('hidden'); }
+function handleSearchInput(e) {
+  const q = e.target.value.toLowerCase().trim();
+  const box = document.getElementById('search-results-container');
+  if (!q) { box.innerHTML = ''; return; }
+  const results = PRODUCTS_DATA.filter(p => (p.name + ' ' + p.category + ' ' + p.desc).toLowerCase().includes(q));
+  box.innerHTML = results.length === 0
+    ? `<div class="text-center py-8 text-brand-silver-dark uppercase text-xs">No masterpieces match your search.</div>`
+    : results.map(p => `
+      <div onclick="closeSearchModal(); openQuickView(${p.id})" class="flex items-center gap-4 bg-neutral-900 border border-brand-border p-3 rounded-lg cursor-pointer hover:border-brand-silver transition">
+        <img src="${p.image}" alt="${p.name}" ${IMG_ERR} class="w-12 h-12 object-cover rounded flex-shrink-0">
+        <div class="flex-1 min-w-0">
+          <span class="text-[9px] uppercase tracking-wider text-brand-silver-dark">${p.category}</span>
+          <h4 class="font-serif text-sm font-bold text-white truncate">${p.name}</h4>
+        </div>
+        <span class="text-xs font-semibold text-white flex-shrink-0">₦${p.price.toLocaleString()}</span>
+      </div>`).join('');
+}
+</script>
+</body>
+</html>
